@@ -24,6 +24,15 @@ jobs:
       - name: 安裝套件
         run: pip install -r requirements.txt
 
+       - name: 測試 Discord 通知
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: |
+          curl -H "Content-Type: application/json" \
+            -d '{"content":"🧪 PS5 補貨通知測試成功！"}' \
+            "$DISCORD_WEBHOOK"
+      
       - name: 執行庫存監控
         run: python monitor.py
         env:
