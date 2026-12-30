@@ -90,6 +90,55 @@
     "price": "NT$36888",
     "link": "https://www.tk3c.com/product/263750-1c2c-01"
   },
+  "https://www.etmall.com.tw/i/8044691": {
+    "status": "缺貨",
+    "name": "尾牙專案 SONY PS5 Slim 光碟版 輕薄型主機 CFI-2118A01 台灣公司貨 PS5 Slim 光碟版",
+    "store": "東森購物",
+    "price": "NT$28000",
+    "link": "https://www.etmall.com.tw/i/8044691"
+  },
+  "https://texas.com.tw/index.php/product/info?id=6610&lang=zh_tw&product_type=new": {
+    "status": "缺貨",
+    "name": "PS5 Slim主機 數位版 台灣專用機 CFI-2118 PS5 Slim 數位版",
+    "store": "德周電玩",
+    "price": "NT$18180",
+    "link": "https://texas.com.tw/index.php/product/info?id=6610&lang=zh_tw&product_type=new"
+  },
+  "https://texas.com.tw/index.php/product/info?id=6222&lang=zh_tw&product_type=new": {
+    "status": "缺貨",
+    "name": "PS5 Pro 數位版 主機 臺灣專用機 PS5 Pro",
+    "store": "德周電玩",
+    "price": "NT$27478",
+    "link": "https://texas.com.tw/index.php/product/info?id=6222&lang=zh_tw&product_type=new"
+  },
+  "https://www.kingstone.com.tw/basic/3030000097779/": {
+    "status": "缺貨",
+    "name": "SONY 索尼 PS5光碟版主機 Slim版 1TB+遊戲多選一+12合一配件組 PS5 Slim 光碟版",
+    "store": "金石堂",
+    "price": "NT$22480",
+    "link": "https://www.kingstone.com.tw/basic/3030000097779/"
+  },
+  "https://www.kingstone.com.tw/basic/3030000097776/": {
+    "status": "缺貨",
+    "name": "SONY 索尼 PS5光碟版主機 Slim版 1TB+遊戲多選一+12合一配件組 PS5 Slim 光碟版",
+    "store": "金石堂",
+    "price": "NT$22480",
+    "link": "https://www.kingstone.com.tw/basic/3030000097776/"
+  },
+  "https://www.kingstone.com.tw/basic/3030000100126/": {
+    "status": "缺貨",
+    "name": "SONY 索尼 PS5 PRO主機 數位版+12合一配件+充電座(送PS提袋) PS5 Pro",
+    "store": "金石堂",
+    "price": "NT$29480",
+    "link": "https://www.kingstone.com.tw/basic/3030000100126/"
+  },
+  "https://www.elifemall.com.tw/product/2150022": {
+    "status": "缺貨",
+    "name": "PlayStation 5 PRO主機 CFI-7022B01 PS5 Pro",
+    "store": "全國電子",
+    "price": "NT$27680",
+    "link": "https://www.elifemall.com.tw/product/2150022"
+  },
   "https://store.sony.com.tw/product/show/8a818bc39abee3b1019ae7ff35b30f15": {
     "status": "缺貨",
     "name": "PlayStation5 (Slim) 數位版 PS5 Slim 數位版",
@@ -258,61 +307,26 @@
     "price": "NT$49800",
     "link": "https://24h.pchome.com.tw/prod/DGBJQS-A900KOGXI"
   },
-  "https://24h.pchome.com.tw/prod/DGBJQS-A900KUIF7": {
-    "status": "缺貨",
-    "name": "PS5 PRO主機+光碟機+精選遊戲 PS5 Pro",
-    "store": "PChome 24h",
-    "price": "NT$59990",
-    "link": "https://24h.pchome.com.tw/prod/DGBJQS-A900KUIF7"
-  },
-  "https://www.etmall.com.tw/i/8044691": {
-    "status": "缺貨",
-    "name": "尾牙專案 SONY PS5 Slim 光碟版 輕薄型主機 CFI-2118A01 台灣公司貨 PS5 Slim 光碟版",
-    "store": "東森購物",
-    "price": "NT$28000",
-    "link": "https://www.etmall.com.tw/i/8044691"
-  },
-  "https://texas.com.tw/index.php/product/info?id=6610&lang=zh_tw&product_type=new": {
-    "status": "缺貨",
-    "name": "PS5 Slim主機 數位版 台灣專用機 CFI-2118 PS5 Slim 數位版",
-    "store": "德周電玩",
-    "price": "NT$18180",
-    "link": "https://texas.com.tw/index.php/product/info?id=6610&lang=zh_tw&product_type=new"
-  },
-  "https://texas.com.tw/index.php/product/info?id=6222&lang=zh_tw&product_type=new": {
-    "status": "缺貨",
-    "name": "PS5 Pro 數位版 主機 臺灣專用機 PS5 Pro",
-    "store": "德周電玩",
-    "price": "NT$27478",
-    "link": "https://texas.com.tw/index.php/product/info?id=6222&lang=zh_tw&product_type=new"
-  },
-  "https://www.kingstone.com.tw/basic/3030000097779/": {
-    "status": "缺貨",
-    "name": "SONY 索尼 PS5光碟版主機 Slim版 1TB+遊戲多選一+12合一配件組 PS5 Slim 光碟版",
-    "store": "金石堂",
-    "price": "NT$22480",
-    "link": "https://www.kingstone.com.tw/basic/3030000097779/"
+  "https://www.elifemall.com.tw/product/2157676": {
+    "status": "待確認",
+    "name": "PlayStation 5 主機 NBA 2K26 Bundle ASIA-00493 PS5（型號待確認）",
+    "store": "全國電子",
+    "price": "NT$17580",
+    "link": "https://www.elifemall.com.tw/product/2157676"
   },
   "https://www.kingstone.com.tw/basic/3030000098453/": {
-    "status": "缺貨",
+    "status": "讀取錯誤",
     "name": "SONY 索尼 PS5光碟版主機 Slim版+魔物獵人 荒野+限量手把+充電座+隨機遊戲(送特典) PS5 Slim 光碟版",
     "store": "金石堂",
-    "price": "NT$27480",
+    "price": "上次 NT$27480",
     "link": "https://www.kingstone.com.tw/basic/3030000098453/"
   },
-  "https://www.kingstone.com.tw/basic/3030000100126/": {
-    "status": "缺貨",
-    "name": "SONY 索尼 PS5 PRO主機 數位版+12合一配件+充電座(送PS提袋) PS5 Pro",
-    "store": "金石堂",
-    "price": "NT$29480",
-    "link": "https://www.kingstone.com.tw/basic/3030000100126/"
-  },
-  "https://www.elifemall.com.tw/product/2150022": {
-    "status": "缺貨",
-    "name": "PlayStation 5 PRO主機 CFI-7022B01 PS5 Pro",
+  "https://www.elifemall.com.tw/product/2159508": {
+    "status": "讀取錯誤",
+    "name": "數位版 PlayStation 5 (CFI-2118B01) CFI-2118B01 PS5 Slim 數位版",
     "store": "全國電子",
-    "price": "NT$27680",
-    "link": "https://www.elifemall.com.tw/product/2150022"
+    "price": "上次 NT$18180",
+    "link": "https://www.elifemall.com.tw/product/2159508"
   },
   "https://www.myfone.com.tw/mfo/buy/prod/P0000203617873?prodSortUid=35055": {
     "status": "讀取錯誤",
@@ -453,20 +467,6 @@
     "store": "燦坤線上購物",
     "price": "上次 NT$20180",
     "link": "https://www.tk3c.com/product/263750"
-  },
-  "https://www.kingstone.com.tw/basic/3030000097776/": {
-    "status": "讀取錯誤",
-    "name": "SONY 索尼 PS5光碟版主機 Slim版 1TB+遊戲多選一+12合一配件組 PS5 Slim 光碟版",
-    "store": "金石堂",
-    "price": "上次 NT$22480",
-    "link": "https://www.kingstone.com.tw/basic/3030000097776/"
-  },
-  "https://www.elifemall.com.tw/product/2157676": {
-    "status": "讀取錯誤",
-    "name": "PlayStation 5 主機 NBA 2K26 Bundle ASIA-00493 PS5（型號待確認）",
-    "store": "全國電子",
-    "price": "上次 NT$17580",
-    "link": "https://www.elifemall.com.tw/product/2157676"
   },
   "https://www.game4fun.com.tw/product/detail/27156?main=01": {
     "status": "讀取錯誤",
@@ -691,12 +691,5 @@
     "store": "momo",
     "price": "—",
     "link": "https://www.momoshop.com.tw/product/15966182"
-  },
-  "https://www.elifemall.com.tw/product/2159508": {
-    "status": "待重查",
-    "name": "數位版 PlayStation 5 (CFI-2118B01) CFI-2118B01 PS5 Slim 數位版",
-    "store": "全國電子",
-    "price": "上次 NT$18180",
-    "link": "https://www.elifemall.com.tw/product/2159508"
   }
 }
