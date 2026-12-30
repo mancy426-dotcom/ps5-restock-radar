@@ -1,6 +1,6 @@
 {
   "https://24h.pchome.com.tw/prod/DGBJG9-1900KXF37": {
-    "status": "缺貨",
+    "status": "可購買",
     "name": "PS5 Slim 數位版 輕薄型主機 PS5 Slim 數位版",
     "store": "PChome 24h",
     "price": "NT$28900",
@@ -314,6 +314,34 @@
     "price": "NT$17580",
     "link": "https://www.elifemall.com.tw/product/2157676"
   },
+  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368952": {
+    "status": "讀取錯誤",
+    "name": "PlayStation PS5 Slim 數位版主機 台灣公司貨 + PS5 GTA6 PS5 Slim 數位版",
+    "store": "Yahoo 購物中心",
+    "price": "上次 NT$30505",
+    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368952"
+  },
+  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364895": {
+    "status": "讀取錯誤",
+    "name": "PlayStation PS5 Pro 數位版主機 + PS 隨機遊戲*4 台灣公司貨 PS5 Pro",
+    "store": "Yahoo 購物中心",
+    "price": "上次 NT$52610",
+    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364895"
+  },
+  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12357886": {
+    "status": "讀取錯誤",
+    "name": "PlayStation PS5 Pro 遊戲主機 CFI-7022B01 PS5 Pro",
+    "store": "Yahoo 購物中心",
+    "price": "上次 NT$45680",
+    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12357886"
+  },
+  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11829912": {
+    "status": "讀取錯誤",
+    "name": "PlayStation 5 Slim 數位版主機 PS5 CFI-2118B01 PS5 Slim 數位版",
+    "store": "Yahoo 購物中心",
+    "price": "上次 NT$24180",
+    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11829912"
+  },
   "https://www.kingstone.com.tw/basic/3030000098453/": {
     "status": "讀取錯誤",
     "name": "SONY 索尼 PS5光碟版主機 Slim版+魔物獵人 荒野+限量手把+充電座+隨機遊戲(送特典) PS5 Slim 光碟版",
@@ -363,26 +391,12 @@
     "price": "上次 NT$32610",
     "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368969"
   },
-  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368952": {
-    "status": "讀取錯誤",
-    "name": "PlayStation PS5 Slim 數位版主機 台灣公司貨 + PS5 GTA6 PS5 Slim 數位版",
-    "store": "Yahoo 購物中心",
-    "price": "上次 NT$30505",
-    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368952"
-  },
   "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368951": {
     "status": "讀取錯誤",
     "name": "PlayStation PS5 Slim 光碟版主機 台灣公司貨 + PS5 GTA6 PS5 Slim 光碟版",
     "store": "Yahoo 購物中心",
     "price": "上次 NT$33663",
     "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368951"
-  },
-  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364895": {
-    "status": "讀取錯誤",
-    "name": "PlayStation PS5 Pro 數位版主機 + PS 隨機遊戲*4 台灣公司貨 PS5 Pro",
-    "store": "Yahoo 購物中心",
-    "price": "上次 NT$52610",
-    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364895"
   },
   "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364894": {
     "status": "讀取錯誤",
@@ -404,13 +418,6 @@
     "store": "Yahoo 購物中心",
     "price": "上次 NT$26180",
     "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11829896"
-  },
-  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11829912": {
-    "status": "讀取錯誤",
-    "name": "PlayStation 5 Slim 數位版主機 PS5 CFI-2118B01 PS5 Slim 數位版",
-    "store": "Yahoo 購物中心",
-    "price": "上次 NT$24180",
-    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11829912"
   },
   "https://www.tk3c.com/product/263750-1216-set01": {
     "status": "讀取錯誤",
@@ -544,13 +551,6 @@
     "store": "myfone",
     "price": "上次 NT$22280",
     "link": "https://www.myfone.com.tw/mfo/buy/prod/P0000203764058?prodSortUid=35055"
-  },
-  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12357886": {
-    "status": "讀取錯誤",
-    "name": "PlayStation PS5 Pro 遊戲主機 CFI-7022B01 PS5 Pro",
-    "store": "Yahoo 購物中心",
-    "price": "上次 NT$45680",
-    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12357886"
   },
   "https://buy.gamer.com.tw/atmItem.php?sn=37915": {
     "status": "請自行查看",
