@@ -132,6 +132,27 @@
     "price": "NT$42288",
     "link": "https://www.tk3c.com/product/263750-1c2c-03"
   },
+  "https://www.myfone.com.tw/mfo/buy/prod/P0000203768931?prodSortUid=35055": {
+    "status": "缺貨",
+    "name": "PS5 Slim 光碟版主機+精選遊戲10選一《贈手把收納包》 PS5 Slim 光碟版",
+    "store": "myfone",
+    "price": "NT$21889",
+    "link": "https://www.myfone.com.tw/mfo/buy/prod/P0000203768931?prodSortUid=35055"
+  },
+  "https://www.myfone.com.tw/mfo/buy/prod/P0000203697756?prodSortUid=35055": {
+    "status": "缺貨",
+    "name": "PS5 Pro 主機+原廠光碟機(贈主機收納包) PS5 Pro",
+    "store": "myfone",
+    "price": "NT$43800",
+    "link": "https://www.myfone.com.tw/mfo/buy/prod/P0000203697756?prodSortUid=35055"
+  },
+  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368969": {
+    "status": "缺貨",
+    "name": "PlayStation PS5 Slim 光碟版主機 台灣公司貨 + 電競商品組合 PS5 Slim 光碟版",
+    "store": "Yahoo 購物中心",
+    "price": "NT$32610",
+    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368969"
+  },
   "https://www.kingstone.com.tw/basic/3030000098453/": {
     "status": "缺貨",
     "name": "SONY 索尼 PS5光碟版主機 Slim版+魔物獵人 荒野+限量手把+充電座+隨機遊戲(送特典) PS5 Slim 光碟版",
@@ -328,47 +349,82 @@
     "price": "NT$59990",
     "link": "https://24h.pchome.com.tw/prod/DGBJQS-A900KUIF7"
   },
-  "https://www.myfone.com.tw/mfo/buy/prod/P0000203768931?prodSortUid=35055": {
-    "status": "缺貨",
-    "name": "PS5 Slim 光碟版主機+精選遊戲10選一《贈手把收納包》 PS5 Slim 光碟版",
-    "store": "myfone",
-    "price": "NT$21889",
-    "link": "https://www.myfone.com.tw/mfo/buy/prod/P0000203768931?prodSortUid=35055"
-  },
-  "https://www.myfone.com.tw/mfo/buy/prod/P0000203659804?prodSortUid=35055": {
-    "status": "缺貨",
-    "name": "SONY PS5 Slim 光碟版主機 PS5 Slim 光碟版",
-    "store": "myfone",
-    "price": "NT$20180",
-    "link": "https://www.myfone.com.tw/mfo/buy/prod/P0000203659804?prodSortUid=35055"
-  },
-  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368952": {
-    "status": "缺貨",
-    "name": "PlayStation PS5 Slim 數位版主機 台灣公司貨 + PS5 GTA6 PS5 Slim 數位版",
-    "store": "Yahoo 購物中心",
-    "price": "NT$30505",
-    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368952"
-  },
-  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364895": {
-    "status": "缺貨",
-    "name": "PlayStation PS5 Pro 數位版主機 + PS 隨機遊戲*4 台灣公司貨 PS5 Pro",
-    "store": "Yahoo 購物中心",
-    "price": "NT$52610",
-    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364895"
-  },
-  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11829912": {
-    "status": "缺貨",
-    "name": "PlayStation 5 Slim 數位版主機 PS5 CFI-2118B01 PS5 Slim 數位版",
-    "store": "Yahoo 購物中心",
-    "price": "NT$24180",
-    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11829912"
-  },
   "https://www.elifemall.com.tw/product/2157676": {
     "status": "待確認",
     "name": "PlayStation 5 主機 NBA 2K26 Bundle ASIA-00493 PS5（型號待確認）",
     "store": "全國電子",
     "price": "NT$17580",
     "link": "https://www.elifemall.com.tw/product/2157676"
+  },
+  "https://www.myfone.com.tw/mfo/buy/prod/P0000203648416?prodSortUid=35055": {
+    "status": "讀取錯誤",
+    "name": "PS5 Slim 光碟版主機+專用風扇直立架(附雙手把充電功能) PS5 Slim 光碟版",
+    "store": "myfone",
+    "price": "上次 NT$20289",
+    "link": "https://www.myfone.com.tw/mfo/buy/prod/P0000203648416?prodSortUid=35055"
+  },
+  "https://www.myfone.com.tw/mfo/buy/prod/P0000203648389?prodSortUid=35055": {
+    "status": "讀取錯誤",
+    "name": "【優惠組合】SONY PS5 Slim 光碟版主機(收納包.風扇組) PS5 Slim 光碟版",
+    "store": "myfone",
+    "price": "上次 NT$20789",
+    "link": "https://www.myfone.com.tw/mfo/buy/prod/P0000203648389?prodSortUid=35055"
+  },
+  "https://www.myfone.com.tw/mfo/buy/prod/P0000203659804?prodSortUid=35055": {
+    "status": "讀取錯誤",
+    "name": "SONY PS5 Slim 光碟版主機 PS5 Slim 光碟版",
+    "store": "myfone",
+    "price": "上次 NT$20180",
+    "link": "https://www.myfone.com.tw/mfo/buy/prod/P0000203659804?prodSortUid=35055"
+  },
+  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368971": {
+    "status": "讀取錯誤",
+    "name": "PlayStation PS5 Pro 數位版主機 台灣公司貨 尾牙套組 PS5 Pro",
+    "store": "Yahoo 購物中心",
+    "price": "上次 NT$55999",
+    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368971"
+  },
+  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368952": {
+    "status": "讀取錯誤",
+    "name": "PlayStation PS5 Slim 數位版主機 台灣公司貨 + PS5 GTA6 PS5 Slim 數位版",
+    "store": "Yahoo 購物中心",
+    "price": "上次 NT$30505",
+    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368952"
+  },
+  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368951": {
+    "status": "讀取錯誤",
+    "name": "PlayStation PS5 Slim 光碟版主機 台灣公司貨 + PS5 GTA6 PS5 Slim 光碟版",
+    "store": "Yahoo 購物中心",
+    "price": "上次 NT$33663",
+    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368951"
+  },
+  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364895": {
+    "status": "讀取錯誤",
+    "name": "PlayStation PS5 Pro 數位版主機 + PS 隨機遊戲*4 台灣公司貨 PS5 Pro",
+    "store": "Yahoo 購物中心",
+    "price": "上次 NT$52610",
+    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364895"
+  },
+  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364894": {
+    "status": "讀取錯誤",
+    "name": "PlayStation PS5 Slim 光碟版主機 + PS 隨機遊戲*4 台灣公司貨 PS5 Slim 光碟版",
+    "store": "Yahoo 購物中心",
+    "price": "上次 NT$31644",
+    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364894"
+  },
+  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364893": {
+    "status": "讀取錯誤",
+    "name": "PlayStation PS5 Slim 數位版主機 + PS 隨機遊戲*4 台灣公司貨 PS5 Slim 數位版",
+    "store": "Yahoo 購物中心",
+    "price": "上次 NT$28676",
+    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364893"
+  },
+  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11829912": {
+    "status": "讀取錯誤",
+    "name": "PlayStation 5 Slim 數位版主機 PS5 CFI-2118B01 PS5 Slim 數位版",
+    "store": "Yahoo 購物中心",
+    "price": "上次 NT$24180",
+    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11829912"
   },
   "https://www.kingstone.com.tw/basic/3030000097771/": {
     "status": "讀取錯誤",
@@ -412,61 +468,12 @@
     "price": "上次 NT$20480",
     "link": "https://www.myfone.com.tw/mfo/buy/prod/P0000203617873?prodSortUid=35055"
   },
-  "https://www.myfone.com.tw/mfo/buy/prod/P0000203648416?prodSortUid=35055": {
-    "status": "讀取錯誤",
-    "name": "PS5 Slim 光碟版主機+專用風扇直立架(附雙手把充電功能) PS5 Slim 光碟版",
-    "store": "myfone",
-    "price": "上次 NT$20289",
-    "link": "https://www.myfone.com.tw/mfo/buy/prod/P0000203648416?prodSortUid=35055"
-  },
   "https://www.myfone.com.tw/mfo/buy/prod/P0000203764058?prodSortUid=35055": {
     "status": "讀取錯誤",
     "name": "SONY PS5 Slim 光碟版主機 (雙手把組)+手把收納包 PS5 Slim 光碟版",
     "store": "myfone",
     "price": "上次 NT$22280",
     "link": "https://www.myfone.com.tw/mfo/buy/prod/P0000203764058?prodSortUid=35055"
-  },
-  "https://www.myfone.com.tw/mfo/buy/prod/P0000203648389?prodSortUid=35055": {
-    "status": "讀取錯誤",
-    "name": "【優惠組合】SONY PS5 Slim 光碟版主機(收納包.風扇組) PS5 Slim 光碟版",
-    "store": "myfone",
-    "price": "上次 NT$20789",
-    "link": "https://www.myfone.com.tw/mfo/buy/prod/P0000203648389?prodSortUid=35055"
-  },
-  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368971": {
-    "status": "讀取錯誤",
-    "name": "PlayStation PS5 Pro 數位版主機 台灣公司貨 尾牙套組 PS5 Pro",
-    "store": "Yahoo 購物中心",
-    "price": "NT$55999",
-    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368971"
-  },
-  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368969": {
-    "status": "讀取錯誤",
-    "name": "PlayStation PS5 Slim 光碟版主機 台灣公司貨 + 電競商品組合 PS5 Slim 光碟版",
-    "store": "Yahoo 購物中心",
-    "price": "上次 NT$32610",
-    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368969"
-  },
-  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368951": {
-    "status": "讀取錯誤",
-    "name": "PlayStation PS5 Slim 光碟版主機 台灣公司貨 + PS5 GTA6 PS5 Slim 光碟版",
-    "store": "Yahoo 購物中心",
-    "price": "上次 NT$33663",
-    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368951"
-  },
-  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364894": {
-    "status": "讀取錯誤",
-    "name": "PlayStation PS5 Slim 光碟版主機 + PS 隨機遊戲*4 台灣公司貨 PS5 Slim 光碟版",
-    "store": "Yahoo 購物中心",
-    "price": "上次 NT$31644",
-    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364894"
-  },
-  "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364893": {
-    "status": "讀取錯誤",
-    "name": "PlayStation PS5 Slim 數位版主機 + PS 隨機遊戲*4 台灣公司貨 PS5 Slim 數位版",
-    "store": "Yahoo 購物中心",
-    "price": "上次 NT$28676",
-    "link": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364893"
   },
   "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12357886": {
     "status": "讀取錯誤",
@@ -551,13 +558,6 @@
     "store": "GAME休閒館",
     "price": "—",
     "link": "https://www.game4fun.com.tw/product/detail/3288?main=01"
-  },
-  "https://www.myfone.com.tw/mfo/buy/prod/P0000203697756?prodSortUid=35055": {
-    "status": "讀取錯誤",
-    "name": "PS5 Pro 主機+原廠光碟機(贈主機收納包) PS5 Pro",
-    "store": "myfone",
-    "price": "上次 NT$43800",
-    "link": "https://www.myfone.com.tw/mfo/buy/prod/P0000203697756?prodSortUid=35055"
   },
   "https://online.uni-prosperity.com.tw/zh/ps5/4413113200201.html": {
     "status": "請自行查看",
